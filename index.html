@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Badge LOKOGBA XWÉ 2026</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+
+<body>
+
+    <h1>Badge LOKOGBA XWÉ 2026</h1>
+
+
+    <div class="formulaire">
+
+        <input 
+            type="text" 
+            id="nom" 
+            placeholder="Entrer votre nom"
+        >
+
+        <br><br>
+
+        <input 
+            type="file" 
+            id="photo" 
+            accept="image/*"
+        >
+
+        <br><br>
+
+        <button id="generer">
+            Générer mon badge
+        </button>
+
+        <button id="telecharger">
+            Télécharger
+        </button>
+
+    </div>
+
+
+
+    <!-- Badge à générer -->
+
+    <div id="badge">
+
+
+        <div class="overlay">
+
+
+            <h2>
+                LOKOGBA XWÉ 2026
+            </h2>
+
+
+            <p class="lieu">
+                YOBOHOUE
+            </p>
+
+
+            <p class="date">
+                21 au 23 AOÛT 2026
+            </p>
+
+
+
+            <!-- Photo du participant -->
+
+            <div class="photo-container">
+
+                <img 
+                    id="photoBadge" 
+                    src="" 
+                    alt="Photo participant"
+                >
+
+            </div>
+
+
+
+            <!-- Nom du participant -->
+
+            <div id="nomBadge">
+                Votre nom
+            </div>
+
+
+
+            <!-- Mention obligatoire -->
+
+            <div class="mention">
+                J’Y SERAI
+            </div>
+
+
+
+        </div>
+
+
+    </div>
+
+
+
+    <!-- Outil de téléchargement -->
+
+    <script src="https://html2canvas.hertzen.com/dist/html2canvas.min.js"></script>
+
+
+    <script src="script.js"></script>
+
+
+</body>
+
+</html>

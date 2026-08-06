@@ -1,0 +1,238 @@
+*{
+    box-sizing: border-box;
+}
+
+
+body{
+
+    font-family: Arial, sans-serif;
+
+    text-align:center;
+
+    background:#eeeeee;
+
+}
+
+
+
+h1{
+
+    color:#8b0000;
+
+    font-size:32px;
+
+}
+
+
+
+.formulaire{
+
+    margin:20px;
+
+}
+
+
+
+input, button{
+
+    padding:12px;
+
+    margin:5px;
+
+    border-radius:8px;
+
+    border:none;
+
+}
+
+
+
+button{
+
+    background:#8b0000;
+
+    color:white;
+
+    font-weight:bold;
+
+    cursor:pointer;
+
+}
+
+
+
+/* Badge carré */
+
+#badge{
+
+    width:600px;
+
+    height:600px;
+
+    margin:30px auto;
+
+    display:none;
+
+    position:relative;
+
+    overflow:hidden;
+
+    border-radius:20px;
+
+
+    /* Pagne comme arrière-plan */
+
+    background-image:url("image/pagne.jpg");
+
+    background-size:cover;
+
+    background-position:center;
+
+}
+
+
+
+
+/* Couche pour améliorer la visibilité */
+
+.overlay{
+
+    width:100%;
+
+    height:100%;
+
+    background:rgba(0,0,0,0.25);
+
+    padding-top:25px;
+
+}
+
+
+
+
+/* Titre */
+
+h2{
+
+    color:white;
+
+    font-size:45px;
+
+    margin:5px;
+
+    font-weight:bold;
+
+    text-shadow:3px 3px 5px black;
+
+}
+
+
+
+.lieu{
+
+    color:white;
+
+    font-size:30px;
+
+    font-weight:bold;
+
+    margin:5px;
+
+    text-shadow:2px 2px 4px black;
+
+}
+
+
+
+.date{
+
+    color:white;
+
+    font-size:25px;
+
+    font-weight:bold;
+
+    margin:5px;
+
+    text-shadow:2px 2px 4px black;
+
+}
+
+
+
+
+/* Cercle photo */
+
+.photo-container{
+
+    width:230px;
+
+    height:230px;
+
+    margin:25px auto 10px;
+
+    border-radius:50%;
+
+    overflow:hidden;
+
+    border:8px solid white;
+
+    background:white;
+
+}
+
+
+
+.photo-container img{
+
+    width:100%;
+
+    height:100%;
+
+    object-fit:cover;
+
+}
+
+
+
+/* Nom de la personne */
+
+#nomBadge{
+
+    color:white;
+
+    font-size:38px;
+
+    font-weight:bold;
+
+    margin-top:10px;
+
+    text-shadow:3px 3px 5px black;
+
+}
+
+
+
+/* Mention J'Y SERAI */
+
+.mention{
+
+    display:inline-block;
+
+    margin-top:10px;
+
+    padding:10px 35px;
+
+    background:white;
+
+    color:#8b0000;
+
+    border-radius:40px;
+
+    font-size:32px;
+
+    font-weight:bold;
+
+    box-shadow:2px 2px 5px black;
+
+}
